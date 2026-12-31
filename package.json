@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-bot-lite",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Personal WhatsApp auto-reply bot, no browser needed",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/",
+    "check-ai": "node check-ai.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "baileys": "7.3.1",
+    "dotenv": "^17.3.1",
+    "pino": "^9.6.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+
+# Private: never publish these
+.env
+.env.*
+!.env.example
+session/
+state.json*
+*.log
+*.key
+*.pem
